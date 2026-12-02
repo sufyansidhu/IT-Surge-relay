@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <Company>IT-Surgeons</Company>
+    <Authors>IT-Surgeons</Authors>
+    <Product>IT-Surge Desk</Product>
+    <Copyright>© 2026 IT-Surgeons. All rights reserved.</Copyright>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>

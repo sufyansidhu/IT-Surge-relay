@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>RemoteDesk.Relay</RootNamespace>
+    <AssemblyName>IT-Surge Desk Relay</AssemblyName>
+    <AssemblyTitle>IT-Surge Desk Relay</AssemblyTitle>
+    <Description>IT-Surge Desk Relay Server by IT-Surgeons</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Shared\RemoteDesk.Core\RemoteDesk.Core.csproj" />
+    <ProjectReference Include="..\..\Shared\RemoteDesk.Protocol\RemoteDesk.Protocol.csproj" />
+  </ItemGroup>
+
+</Project>
